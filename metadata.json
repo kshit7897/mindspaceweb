@@ -1,0 +1,5 @@
+{
+  "name": "MindSpace – Personal Mental Health Journal",
+  "description": "A calm, clean, and soothing web app to help users track their daily moods and write private journal entries to manage mental health and mindfulness. All data is stored locally in your browser.",
+  "requestFramePermissions": []
+}
